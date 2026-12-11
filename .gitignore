@@ -1,0 +1,35 @@
+# macOS / editors
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Data: raw/processed datasets are downloaded, not committed (licence + size).
+# The dev/test split IDs ARE committed so results are reproducible.
+ml/data/raw/
+ml/data/processed/
+catboost_info/
+
+# Android (filled in when the app is scaffolded)
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/captures/
+*.keystore
+*.jks
+
+# Secrets
+.env
+*.pem
+google-services.json
